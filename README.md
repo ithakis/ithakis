@@ -16,4 +16,4 @@ Quant and builder based in Budapest. I validate interest rate derivatives models
 
 MSc Computational Science (Computational Finance), University of Amsterdam
 
-[LinkedIn](https://www.linkedin.com/in/atsoskounoglou/) · alexander.tsoskounoglou@gmail.com
+[LinkedIn](https://www.linkedin.com/in/alexander-tsoskounoglou-506a8543a/) · alexander.tsoskounoglou@gmail.com
